@@ -45,7 +45,7 @@
     "firebase": "^9.6.4",
     "ionicons": "^5.4.0",
     "mapbox-gl": "^2.7.0",
-    "maplibre-gl": "^2.1.7",
+    "maplibre-gl": "^5.24.1",
     "mobiscroll": "^3.0.0-beta6",
     "moment": "^2.29.1",
     "phonegap-plugin-barcodescanner": "^8.1.0",
